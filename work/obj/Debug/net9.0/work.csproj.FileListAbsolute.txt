@@ -1,0 +1,14 @@
+C:\Users\kiruf\RiderProjects\work\work\obj\Debug\net9.0\work.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kiruf\RiderProjects\work\work\obj\Debug\net9.0\work.AssemblyInfoInputs.cache
+C:\Users\kiruf\RiderProjects\work\work\obj\Debug\net9.0\work.AssemblyInfo.cs
+C:\Users\kiruf\RiderProjects\work\work\obj\Debug\net9.0\work.csproj.CoreCompileInputs.cache
+C:\Users\kiruf\RiderProjects\work\work\bin\Debug\net9.0\work.exe
+C:\Users\kiruf\RiderProjects\work\work\bin\Debug\net9.0\work.deps.json
+C:\Users\kiruf\RiderProjects\work\work\bin\Debug\net9.0\work.runtimeconfig.json
+C:\Users\kiruf\RiderProjects\work\work\bin\Debug\net9.0\work.dll
+C:\Users\kiruf\RiderProjects\work\work\bin\Debug\net9.0\work.pdb
+C:\Users\kiruf\RiderProjects\work\work\obj\Debug\net9.0\work.dll
+C:\Users\kiruf\RiderProjects\work\work\obj\Debug\net9.0\refint\work.dll
+C:\Users\kiruf\RiderProjects\work\work\obj\Debug\net9.0\work.pdb
+C:\Users\kiruf\RiderProjects\work\work\obj\Debug\net9.0\work.genruntimeconfig.cache
+C:\Users\kiruf\RiderProjects\work\work\obj\Debug\net9.0\ref\work.dll
