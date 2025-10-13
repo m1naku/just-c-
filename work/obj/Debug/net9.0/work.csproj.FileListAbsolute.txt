@@ -12,3 +12,4 @@ C:\Users\kiruf\RiderProjects\work\work\obj\Debug\net9.0\refint\work.dll
 C:\Users\kiruf\RiderProjects\work\work\obj\Debug\net9.0\work.pdb
 C:\Users\kiruf\RiderProjects\work\work\obj\Debug\net9.0\work.genruntimeconfig.cache
 C:\Users\kiruf\RiderProjects\work\work\obj\Debug\net9.0\ref\work.dll
+C:\Users\kiruf\RiderProjects\work\work\obj\Debug\net9.0\work.sourcelink.json
